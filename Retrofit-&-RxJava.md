@@ -1,5 +1,4 @@
-# First Steps
-**1. Add dependencies**
+## 1. Add dependencies
 ```
 implementation 'com.google.code.gson:gson:2.8.5'// => Gson for serialize/desirialize json
 implementation 'com.squareup.retrofit2:retrofit:2.5.0'// => Http Requests
